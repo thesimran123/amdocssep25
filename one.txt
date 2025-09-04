@@ -1,0 +1,6 @@
+[A[C[C[C[C[C[C[C[C[C[D[D one.txt
+Big Data Analysis
+Hadoop Architecture
+Kafka - Zookeeper
+
+cat > one.txt
